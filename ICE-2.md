@@ -3,6 +3,7 @@
 
 ### Code snippets
 ![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICE%202/documentation/code1111.PNG)
+We add the libraries and the stylesheets
 ![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICE%202/documentation/code222.PNG)
 Here the input in the funcion the input of the user is read, in this case state and city and perform a request to server to fetch the weather information,and display it to the user
 ### login page
