@@ -1,0 +1,2 @@
+AIM
+ To Create a single page application using bootstrap framework where the page should have two text fields that takes state code fo and to pass those values and display weather details of  the city like temperatureand weather condition for next 5 hours.
