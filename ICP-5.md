@@ -39,3 +39,8 @@ Output:
 As we can see we get the coordinates of our location with marker on it.
 
 ![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/Output2.PNG) 
+
+Note:
+I am not getting the exact coordinates of my location, I have also done the debugging process but I think it is the emulators fault.
+I am also posting my debugging process video link below:
+https://youtu.be/pBQ9n_yfVyE
