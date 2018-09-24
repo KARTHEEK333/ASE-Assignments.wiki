@@ -23,7 +23,7 @@ We can generate the keys using the google developer console and request the api 
 
 Code Snippets:
 
-Here the OnMapReady method is called when the maps are ready and we use the location manager to get location service method
+Here the OnMapReady method is called and we use the location manager to get location service method
 ![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/code_1.png)
 
 we write code to get the location of the user, here we have used the GPS_PROVIDER to get the lat and lng of the user
