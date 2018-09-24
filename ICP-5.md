@@ -1,0 +1,40 @@
+Name: Kartheek Katta
+
+Class id: 25
+
+AIM: To create an android app to display users current location with a marker on the map along with the coordinate details.
+
+Creating new project:
+Creating a new project in the android studio , the studio will ask all the requirements that we need to have in the app
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/project.PNG)
+
+We choose the googlemap activity since we are buliding a location finder app
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/gallery.PNG)
+
+
+GoogleMapAPI Keys:
+
+We can generate the keys using the google developer console and request the api credentials
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/googlemapAPI.png)
+
+
+Code Snippets:
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/code_1.png)
+
+we write code to get the location of the user, for that we are using location service method
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/code_2.png)
+
+Here we copy the GoogleMap api in the strings
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/code_3.png)
+
+Output:
+
+As we can see we get the coordinates of our location with marker on it.
+
+![](https://github.com/KARTHEEK333/ASE-Assignments/blob/master/ICP%205/documentation/Output2.PNG) 
